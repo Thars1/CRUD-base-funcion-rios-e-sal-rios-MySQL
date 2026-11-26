@@ -19,8 +19,8 @@ FOREIGN KEY (funcionario_id) REFERENCES Funcionarios(id)
 );
 
 INSERT INTO Funcionarios (nome,cargo)
-VALUES ("Bruno","Gerente"), ("Daniel", "Analista de Sistemas"), ("Maria", "Contadora"),
-("Tharsis", "Desenvolvedor"), ("Gustavo","Desing" );
+VALUES ("Bruno","Gerente"), ("Daniel", "Analista de Sistemas"), ("Maria", "Desenvolvedor"),
+("Tharsis", "Desenvolvedor"), ("Gustavo","Desenvolvedor" );
 
 INSERT INTO salarios(funcionario_id,salario, data_pagamento)
 VALUES (1,5000.00, '2026-11-01'),(2,10000.00, '2026-11-20'),(3,3500.00, '2026-11-26'),(4,4500.00, '2026-11-25')
